@@ -17,4 +17,4 @@
 
 
 
-##To download and edit it, clone the repo and go to the folder "Diagram" to see all the draw.io files.
+## To download and edit it, clone the repo and go to the folder "Diagram" to see all the draw.io files.
