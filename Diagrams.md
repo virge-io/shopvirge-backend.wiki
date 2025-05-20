@@ -1,13 +1,16 @@
-#C4 diagrams:
+# System Design Diagrams (C4 Model)
 
-## C1: System Context Diagram  
-![ShopVirge C1 drawio](https://github.com/user-attachments/assets/eaa411e5-8df4-4923-9e88-4f7488a6e6c4)
+## C1 - Context
+[Download Diagram](Diagrams/ShopVirge_C1.drawio)
 
-## C2: Container Diagram
-![ShopVirge C2 drawio](https://github.com/user-attachments/assets/46a2239c-0b1a-4cc0-9d43-8e28f94ef61d)
+## C2 - Container
+[Download Diagram](Diagrams/ShopVirge_C2.drawio)
 
-## C3: Component Diagram – Everything View  
-![ShopVirge C3 Everything drawio](https://github.com/user-attachments/assets/d3d7140c-477d-4591-a8de-8259b1ed3957)
+## C3 - Component
+[Download Diagram](Diagrams/ShopVirge_C3_Everything.drawio)
 
-## C4: Component Diagram – Final Everything View 
-![ShopVirge C4 Everything drawio](https://github.com/user-attachments/assets/2a3177bd-6297-4fb0-b19f-adbfb6b775b6)
+## C3 - Frontend Focus
+[Download Diagram](Diagrams/ShopVirge_C3_FE.drawio)
+
+## C4 - Combined View
+[Download Diagram](Diagrams/ShopVirge_C4_Everything.drawio)
