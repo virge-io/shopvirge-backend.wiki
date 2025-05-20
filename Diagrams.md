@@ -3,7 +3,7 @@
 ## C1: System Context Diagram  
 ![ShopVirge C1 drawio](https://github.com/user-attachments/assets/408017b3-0f55-47d2-87d2-141d0926915d)
 
-[drawio](docs/diagrams/ShopVirge_C1.drawio)
+[drawio](https://github.com/acidjunk/shop-backend/blob/main/docs/diagrams/ShopVirge_C1.drawio)
 
 ## C2: Container Diagram  
 ![ShopVirge C2 drawio](https://github.com/user-attachments/assets/00716f64-27fc-43b3-ad23-daac493d885a)
